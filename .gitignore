@@ -8,7 +8,6 @@ env/
 
 # Project artifacts
 data/
-models/
 
 # OS / editor
 .DS_Store
